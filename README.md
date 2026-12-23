@@ -13,6 +13,13 @@ describes the project and its progress; the source is kept private for now.
 - **Navigation hints on the instrument cluster** while a navigation app is guiding.
 - **App grid:** all installed apps with favourites, day and night styles, and edge gestures.
 
+## Phone app
+
+An Android app (Android 8 or newer) that shows the car's charge, range, doors and climate, and wakes the car with a
+text message. It needs the launcher in the car and Tailscale on the phone.
+[Download the latest version](https://github.com/solevi/honda-launcher/releases/latest/download/ens1-phone.apk)
+([release notes](https://github.com/solevi/honda-launcher/releases/latest)).
+
 ## Changelog
 
 | Version | Date | Changes |
